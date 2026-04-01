@@ -1,27 +1,25 @@
-# From Observation to Action: Latent Action-based Primitive Segmentation for VLA Pre-training in Industrial Settings
+# osmAG-Nav: A Hierarchical Semantic Topometric Navigation Stack for Robust Lifelong Indoor Autonomy
 
-This is the project page for our paper on unsupervised action primitive segmentation from industrial videos.
+This repository hosts the project page for the osmAG-Nav paper.
 
-**[Paper](https://arxiv.org/abs/2511.21428)** | **[Code](https://github.com/jiajiezhang7/latent_rep_from_video)**
+**[Paper](./static/papers/osmag-nav-arxiv-2603.28271.pdf)** | **[arXiv](https://arxiv.org/abs/2603.28271)** | **[Code](https://github.com/jiajiezhang7/osmAG-Nav)**
 
 ## Abstract
 
-We present a novel unsupervised framework to unlock vast unlabeled human demonstration data from continuous industrial video streams for Vision-Language-Action (VLA) model pre-training. Our method first trains a lightweight motion tokenizer to encode motion dynamics, then employs an unsupervised action segmenter leveraging a novel "Latent Action Energy" metric to discover and segment semantically coherent action primitives.
+The deployment of mobile robots in large-scale, multi-floor environments demands navigation systems that achieve spatial scalability without compromising local kinematic precision. Traditional navigation stacks, predominantly reliant on monolithic occupancy grid maps, face severe bottlenecks in storage efficiency, cross-floor reasoning, and long-horizon planning.
+
+To address these systemic limitations, this paper presents **osmAG-Nav**, a complete, open-source navigation stack for ROS2 built upon the hierarchical semantic topometric **OpenStreetMap Area Graph (osmAG)** map standard. The system follows a "System of Systems" architecture that decouples global topological reasoning from local metric execution. Extensive experiments on a real-world multi-story indoor-outdoor campus (>11,025 m^2) show that, on the comparable same-floor benchmark subset, osmAG-Nav delivers up to 7816x lower planning latency than a grid-based baseline on long routes while maintaining low path-length overhead and lifelong localization stability.
 
 ## Citation
 
-If you find this work useful, please cite:
 ```bibtex
-@misc{zhang2025observationactionlatentactionbased,
-  title={From Observation to Action: Latent Action-based Primitive Segmentation for VLA Pre-training in Industrial Settings}, 
-  author={Jiajie Zhang and Sören Schwertfeger and Alexander Kleiner},
-  year={2025},
-  eprint={2511.21428},
+@misc{zhang2026osmagnavhierarchicalsemantictopometric,
+  title={osmAG-Nav: A Hierarchical Semantic Topometric Navigation Stack for Robust Lifelong Indoor Autonomy},
+  author={Yongqi Zhang and Jiajie Zhang and Chengqian Li and Fujing Xie and Sören Schwertfeger},
+  year={2026},
+  eprint={2603.28271},
   archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2511.21428}, 
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2603.28271},
 }
 ```
-
-## Website License
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.

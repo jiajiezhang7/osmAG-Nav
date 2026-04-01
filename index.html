@@ -3,31 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="description"
-        content="A novel unsupervised framework to unlock vast unlabeled human demonstration data from continuous industrial video streams for Vision-Language-Action (VLA) model pre-training.">
-  <meta name="keywords" content="VLA, Vision Language Action Model, TAD, Temporal Action Detection, Manufacturing, Robotics">
+        content="osmAG-Nav is a hierarchical semantic topometric navigation stack for robust lifelong indoor autonomy in large-scale multi-floor environments.">
+  <meta name="keywords" content="Navigation Systems, Topological Maps, Hierarchical Planning, ROS2, Semantic Mapping, Lifelong Localization">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>From Observation to Action: Latent Action-based Primitive Segmentation</title>
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
-    gtag('js', new Date());
-
-    gtag('config', 'G-PYVRSFMDRL');
-  </script>
+  <title>osmAG-Nav: A Hierarchical Semantic Topometric Navigation Stack for Robust Lifelong Indoor Autonomy</title>
 
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
         rel="stylesheet">
 
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
   <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
   <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
@@ -36,30 +20,15 @@
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
   <script src="./static/js/index.js"></script>
 </head>
 <body>
 
 <nav class="navbar" role="navigation" aria-label="main navigation">
-  <div class="navbar-brand">
-    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-      <span aria-hidden="true"></span>
-    </a>
-  </div>
-  <div class="navbar-menu">
+  <div class="navbar-menu is-active">
     <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
-      <a class="navbar-item" href="https://jiajiezhang7.github.io/">
-      <span class="icon">
-          <i class="fas fa-home"></i>
-      </span>
-      </a>
-
-          </div>
-
+      <span class="navbar-item has-text-weight-semibold">osmAG-Nav</span>
+    </div>
   </div>
 </nav>
 
@@ -69,27 +38,28 @@
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column has-text-centered">
-          <h1 class="title is-1 publication-title">From Observation to Action: Latent Action-based Primitive Segmentation for VLA Pre-training in Industrial Settings</h1>
+          <h1 class="title is-1 publication-title">osmAG-Nav: A Hierarchical Semantic Topometric Navigation Stack for Robust Lifelong Indoor Autonomy</h1>
           <div class="is-size-5 publication-authors">
-            <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=XcjYjJYAAAAJ&hl=en">Jiajie Zhang</a><sup>1</sup>,</span>
-            <span class="author-block">
-              <a href="https://scholar.google.com/citations?hl=de&user=Y2olJ9kAAAAJ">Sören Schwertfeger</a><sup>1</sup>,</span>
-            <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=2J5RWqcAAAAJ&hl=en">Alexander Kleiner</a><sup>2</sup>
-            </span>
+            <span class="author-block">Yongqi Zhang<sup>1,&dagger;</sup>,</span>
+            <span class="author-block">Jiajie Zhang<sup>1,&dagger;</sup>,</span>
+            <span class="author-block">Chengqian Li<sup>1</sup>,</span>
+            <span class="author-block">Fujing Xie<sup>1</sup>,</span>
+            <span class="author-block">S&ouml;ren Schwertfeger<sup>1,*</sup></span>
           </div>
 
           <div class="is-size-5 publication-authors">
-            <span class="author-block"><sup>1</sup>ShanghaiTech University,</span>
-            <span class="author-block"><sup>2</sup>Hangzhou Dianzi University</span>
+            <span class="author-block"><sup>1</sup>School of Computer Science and Technology, ShanghaiTech University, Shanghai, China</span>
+          </div>
+
+          <div class="is-size-6 publication-authors">
+            <span class="author-block">&dagger; Equal contribution.</span>
+            <span class="author-block">* Corresponding author: soerensch@shanghaitech.edu.cn</span>
           </div>
 
           <div class="column has-text-centered">
             <div class="publication-links">
-              <!-- PDF Link. -->
               <span class="link-block">
-                <a href="https://arxiv.org/pdf/2511.21428"
+                <a href="./static/papers/osmag-nav-arxiv-2603.28271.pdf"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="fas fa-file-pdf"></i>
@@ -98,7 +68,7 @@
                 </a>
               </span>
               <span class="link-block">
-                <a href="https://arxiv.org/abs/2511.21428"
+                <a href="https://arxiv.org/abs/2603.28271"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="ai ai-arxiv"></i>
@@ -106,9 +76,8 @@
                   <span>arXiv</span>
                 </a>
               </span>
-              <!-- Code Link. -->
               <span class="link-block">
-                <a href="https://github.com/jiajiezhang7/LAPS"
+                <a href="https://github.com/jiajiezhang7/osmAG-Nav"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="fab fa-github"></i>
@@ -128,49 +97,98 @@
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="./static/images/action_segmentor_teaser.png" alt="Teaser" style="width: 100%;">
+      <img src="./static/images/osmag-nav/teaser.png" alt="osmAG-Nav teaser" style="width: 100%;">
       <h2 class="subtitle has-text-centered">
-        Our framework automatically segments continuous industrial videos into semantically coherent action primitives for VLA pre-training.
+        osmAG-Nav performs topology-centric indoor navigation across large multi-floor environments, routing through semantic passages such as elevators while keeping the runtime local metric map memory footprint bounded independently of total map size.
       </h2>
     </div>
   </div>
 </section>
 
 
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3 has-text-centered">At a Glance</h2>
+        <div class="columns is-multiline">
+          <div class="column is-one-third-desktop is-half-tablet">
+            <div class="box has-text-centered">
+              <p class="heading">Campus Benchmark</p>
+              <p class="title is-3">&gt;11,025 m<sup>2</sup></p>
+              <p>Real-world multi-story indoor-outdoor campus-scale evaluation environment at ShanghaiTech University.</p>
+            </div>
+          </div>
+          <div class="column is-one-third-desktop is-half-tablet">
+            <div class="box has-text-centered">
+              <p class="heading">Map Storage</p>
+              <p class="title is-3">1.4 MB</p>
+              <p>Compared with 48.5 MB for a 2D occupancy grid and 1536 MB for a downsampled 3D point cloud.</p>
+            </div>
+          </div>
+          <div class="column is-one-third-desktop is-half-tablet">
+            <div class="box has-text-centered">
+              <p class="heading">Planning Speedup</p>
+              <p class="title is-3">7816x</p>
+              <p>Speedup over Grid A* on long same-floor routes, with 1995x speedup on medium routes.</p>
+            </div>
+          </div>
+          <div class="column is-one-third-desktop is-half-tablet">
+            <div class="box has-text-centered">
+              <p class="heading">Corridor ATE RMSE</p>
+              <p class="title is-3">0.36 m</p>
+              <p>Reduced from 1.26 m with the original AGLoc baseline in degenerate corridors.</p>
+            </div>
+          </div>
+          <div class="column is-one-third-desktop is-half-tablet">
+            <div class="box has-text-centered">
+              <p class="heading">Long-Range Mission</p>
+              <p class="title is-3">235 m</p>
+              <p>Single-floor long-range mission used to validate end-to-end integrated stack reliability.</p>
+            </div>
+          </div>
+          <div class="column is-one-third-desktop is-half-tablet">
+            <div class="box has-text-centered">
+              <p class="heading">Mission Success</p>
+              <p class="title is-3">9 / 10</p>
+              <p>Repeated end-to-end trials with an average mission duration of 7 min 37 sec.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 
 <section class="section">
   <div class="container is-max-desktop">
-    <!-- Abstract. -->
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            We present a novel unsupervised framework to unlock vast unlabeled human demonstration data from continuous industrial video streams for Vision-Language-Action (VLA) model pre-training.
+            The deployment of mobile robots in large-scale, multi-floor environments demands navigation systems that achieve spatial scalability without compromising local kinematic precision. Traditional navigation stacks, predominantly reliant on monolithic occupancy grid maps, face severe bottlenecks in storage efficiency, cross-floor reasoning, and long-horizon planning.
           </p>
           <p>
-            Our method first trains a lightweight motion tokenizer to encode motion dynamics, then employs an unsupervised action segmenter leveraging a novel "Latent Action Energy" metric to discover and segment semantically coherent action primitives. The pipeline outputs both segmented video clips and their corresponding latent action sequences, providing structured data directly suitable for VLA pre-training.
+            To address these systemic limitations, this paper presents <b>osmAG-Nav</b>, a complete, open-source navigation stack for ROS2 built upon the hierarchical semantic topometric <b>OpenStreetMap Area Graph (osmAG)</b> map standard. The system follows a "System of Systems" architecture that decouples global topological reasoning from local metric execution. A Hierarchical osmAG planner replaces dense grid searches with an LCA-anchored planning pipeline on a passage-centric graph whose edge costs are derived from local raster traversability rather than Euclidean distance, yielding low-millisecond planning even on long campus-scale routes. A Rolling Window mechanism rasterizes only a fixed-size local metric grid around the robot, keeping the local costmap memory footprint independent of the total mapped area, while a Segmented Execution strategy dispatches intermediate goals sequentially to standard ROS2 controllers for smooth, continuous handoffs.
           </p>
           <p>
-            Evaluations on public benchmarks and a proprietary electric motor assembly dataset demonstrate effective segmentation of key tasks performed by humans at workstations. Further clustering and quantitative assessment via a Vision-Language Model confirm the semantic coherence of the discovered action primitives. To our knowledge, this is the first fully automated end-to-end system for extracting and organizing VLA pre-training data from unstructured industrial videos, offering a scalable solution for embodied AI integration in manufacturing.
+            System robustness is reinforced by a structure-aware LiDAR localization framework that filters dynamic clutter against permanent architectural priors. Extensive experiments on a real-world multi-story indoor-outdoor campus (&gt;11,025 m<sup>2</sup>) show that, on the comparable same-floor benchmark subset, osmAG-Nav delivers up to 7816x lower planning latency than a grid-based baseline on long routes while maintaining low path-length overhead and lifelong localization stability. A single-floor long-range robot mission further validates integrated stack reliability. The full stack is released as modular ROS2 Lifecycle Nodes.
           </p>
         </div>
       </div>
     </div>
-    <!--/ Abstract. -->
 
-    <!-- Paper video. -->
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Video</h2>
         <div class="publication-video">
-          <iframe src="https://www.youtube.com/embed/asTX-f2CCL0?rel=0&amp;showinfo=0"
+          <iframe src="https://www.youtube.com/embed/J5tE_hQxxQg?rel=0&amp;showinfo=0"
                   frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
         </div>
       </div>
     </div>
-    <!--/ Paper video. -->
   </div>
 </section>
 
@@ -179,87 +197,122 @@
   <div class="container is-max-desktop">
 
     <div class="columns is-centered">
-
-      <!-- Method Pipeline. -->
       <div class="column is-full-width">
         <div class="content">
-          <h2 class="title is-3">Method Pipeline</h2>
-          <p>Overview of the LAPS pipeline:</p>
+          <h2 class="title is-3">Method Overview</h2>
           <p>
-            <b>(1) Motion Tracking:</b> Extracts motion keypoints from raw video using a point tracker.
+            <b>System of Systems:</b> osmAG-Nav replaces a monolithic occupancy-grid world model with a decoupled stack in which the environment layer maintains the persistent semantic-topological map, the deliberative layer performs hierarchical passage-centric planning and structure-based localization, and the execution layer remains standard Nav2.
           </p>
           <p>
-            <b>(2) Action Detection & Segmentation:</b> Generates a latent vector stream via a motion tokenizer and identifies action boundaries to segment latent vectors, video clips, and action codes.
+            <b>Rolling Window:</b> a fixed-size local grid is rasterized online from the vector map and published as <code>/local_AGgridmap</code>, keeping local costmap memory bounded independently of building scale.
           </p>
           <p>
-            <b>(3) Semantic Action Clustering:</b> Groups the segmented latent vectors into meaningful semantic action clusters.
+            <b>Hierarchical Planning and Segmented Execution:</b> the planner reasons over passages instead of dense global grids, performs LCA-based attach-lift-expand planning, and dispatches intermediate goals sequentially through <code>NavigateToPose</code>.
           </p>
-          <img src="./static/images/pipeline.jpeg" alt="Method Pipeline" style="width: 100%;">
+          <p>
+            <b>Structure-Aware Localization:</b> AGLoc++ filters dynamic clutter against permanent architectural structure and fuses scan matching with odometry to improve long-term robustness in dynamic and geometrically degenerate corridors.
+          </p>
+          <img src="./static/images/osmag-nav/system_architecture.png" alt="System architecture of osmAG-Nav" style="width: 100%;">
+
+          <h3 class="title is-4">Hierarchical Planning Engine</h3>
+          <p>
+            A core contribution of osmAG-Nav is its LCA-anchored hierarchical planner. Instead of searching the full global graph uniformly, the planner first identifies the common parent of the start and goal areas, attaches the query to the leaf graph, lifts the frontier through the hierarchy, performs compact A* at the reduced graph level, and finally expands the compact trace back to the full passage sequence.
+          </p>
+          <img src="./static/images/osmag-nav/hierarchical_engine.jpg" alt="Hierarchical planning engine" style="width: 100%;">
+
+          <div class="columns">
+            <div class="column is-half-desktop">
+              <h3 class="title is-4">Rolling Window and Segmented Execution</h3>
+              <p>
+                The topology-to-metric bridge couples global semantic routing in <code>AGmap</code> with bounded local execution in Nav2. When the next passage lies beyond the current local map, the planner projects a proxy goal to the local boundary and refreshes it as the rolling window advances.
+              </p>
+              <img src="./static/images/osmag-nav/rolling_window_execution.png" alt="Rolling window and segmented execution" style="width: 100%;">
+            </div>
+            <div class="column is-half-desktop">
+              <h3 class="title is-4">Automated Map Generation</h3>
+              <p>
+                Complementing the runtime stack, osmAG-Nav includes an automated CAD-to-osmAG pipeline that extracts structure from architectural <code>.dxf</code> input, segments navigable areas, and outputs a semantic vector map ready for deployment.
+              </p>
+              <img src="./static/images/osmag-nav/map_generation.png" alt="Automated map generation pipeline" style="width: 100%;">
+            </div>
+          </div>
         </div>
       </div>
     </div>
-    <!--/ Method Pipeline. -->
 
-    <!-- Clustering Results. -->
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+
     <div class="columns is-centered">
       <div class="column is-full-width">
-        <h2 class="title is-3">Clustering Results</h2>
+        <h2 class="title is-3">Experimental Results</h2>
         <p class="content has-text-justified">
-          Visualization of discovered action primitives through clustering. Each cluster represents a semantically coherent action type.
+          The paper evaluates osmAG-Nav on a real-world multi-story ShanghaiTech campus environment covering more than 11,025 m<sup>2</sup>, with experiments spanning map storage efficiency, global planning scalability, localization robustness, and long-range integrated navigation.
         </p>
-        
-        <h3 class="title is-4"> Exocentric View Dataset</h3>
+
+        <h3 class="title is-4">Planning Scalability</h3>
+        <p class="content has-text-justified">
+          On the common same-floor comparable subset, the hierarchical planner remains in the low-millisecond regime and achieves 1995x and 7816x speedups over Grid A* on medium and long routes, respectively, while keeping only small path-length overhead relative to the grid baseline.
+        </p>
         <div class="content has-text-centered">
-          <video autoplay loop muted playsinline style="width: 100%;">
-            <source src="./static/videos/D01_Cluster.m4v" type="video/mp4">
-          </video>
+          <img src="./static/images/osmag-nav/planning_scalability.png" alt="Planning scalability benchmark" style="width: 100%;">
         </div>
 
-        <h3 class="title is-4"> Top-down View Dataset</h3>
-        <div class="content has-text-centered">
-          <video autoplay loop muted playsinline style="width: 100%;">
-            <source src="./static/videos/D02_Cluster.m4v" type="video/mp4">
-          </video>
+        <div class="columns">
+          <div class="column is-half-desktop">
+            <h3 class="title is-4">Localization Robustness</h3>
+            <p class="content has-text-justified">
+              In geometrically degenerate corridors, AGLoc++ reduces corridor ATE RMSE from 1.26 m to 0.36 m while preserving strong laboratory accuracy, substantially improving lifelong localization stability over both AMCL and the original AGLoc baseline.
+            </p>
+            <div class="content has-text-centered">
+              <img src="./static/images/osmag-nav/localization_comparison.png" alt="Localization comparison in a corridor" style="width: 100%;">
+            </div>
+          </div>
+          <div class="column is-half-desktop">
+            <h3 class="title is-4">Real-World Planning Example</h3>
+            <p class="content has-text-justified">
+              An actual deployed campus-scale route visualized in RViz shows that osmAG-Nav handles multi-building and multi-floor navigation as one unified hierarchical planning problem, including outdoor connectors and elevator transitions as explicit semantic passages.
+            </p>
+            <div class="content has-text-centered">
+              <img src="./static/images/osmag-nav/rviz_path.png" alt="RViz visualization of an actual hierarchical route" style="width: 100%;">
+            </div>
+          </div>
         </div>
 
       </div>
     </div>
-    <!--/ Clustering Results. -->
+
+  </div>
+</section>
 
 
-    <!-- Concurrent Work. -->
+<section class="section">
+  <div class="container is-max-desktop">
+
     <div class="columns is-centered">
       <div class="column is-full-width">
-        <h2 class="title is-3">Related Links</h2>
+        <h2 class="title is-3">Key Results</h2>
 
         <div class="content has-text-justified">
-          <h3 class="title is-4">Foundations: Latent Action Representations</h3>
           <p>
-            <a href="https://arxiv.org/abs/2506.14198"><b>AMPLIFY: Actionless Motion Priors for Robot Learning</b></a> <i>Collins et al., 2025</i><br>
-            The architectural foundation for our <b>Motion Tokenizer</b>. We adapt their quantized autoencoder to define "Action Energy" for temporal segmentation rather than direct policy learning.
+            <b>Storage efficiency:</b> for the 11,025 m<sup>2</sup> campus map, osmAG stores the full environment in just <b>1.4 MB</b>, compared with approximately <b>48.5 MB</b> for a 2D occupancy grid and <b>1536 MB</b> for a downsampled 3D point cloud.
           </p>
           <p>
-            <a href="https://arxiv.org/abs/2410.11758"><b>LAPA: Latent Action Pretraining from Videos</b></a> <i>Ye et al., 2024</i><br>
-            A key precedent in latent pre-training. While LAPA focuses on reconstruction objectives, our work addresses the upstream challenge of <b>automatically segmenting</b> primitives from continuous, unstructured streams.
+            <b>Long-range planning:</b> on long same-floor routes, the Hierarchical osmAG planner achieves up to <b>7816x</b> speedup over Grid A* while maintaining low path-length overhead.
           </p>
           <p>
-            <a href="https://arxiv.org/abs/2312.10812"><b>LAPO: Learning to Act without Actions</b></a> <i>Schmidt & Jiang, 2023</i><br>
-            Demonstrates the power of latent spaces. We advance this by moving away from pixel-level prediction (which captures noise) to a semantic <b>behavioral intent</b> metric for boundary detection.
-          </p>
-
-          <h3 class="title is-4">Context & Tools</h3>
-          <p>
-            <a href="https://arxiv.org/abs/2406.09246"><b>OpenVLA: An Open-Source Vision-Language-Action Model</b></a> <i>Kim et al., 2024</i><br>
-            A representative generalist VLA. Our pipeline aims to solve the critical "data sourcing bottleneck" for training such models in industrial domains.
+            <b>Localization stability:</b> the corridor-average ATE RMSE drops from <b>1.26 m</b> with AGLoc to <b>0.36 m</b> with AGLoc++, showing materially stronger robustness in feature-poor environments.
           </p>
           <p>
-            <a href="https://github.com/facebookresearch/co-tracker"><b>CoTracker3: Point Tracking by Pseudo-labelling</b></a> <i>Karaev et al., 2025</i><br>
-            The state-of-the-art point tracker utilized in our pipeline to extract dense motion dynamics from raw industrial footage.
+            <b>Integrated autonomy:</b> in a <b>235 m</b> long-range single-floor mission, osmAG-Nav succeeds in <b>9/10</b> trials with an average mission duration of <b>7 min 37 sec</b>.
           </p>
         </div>
       </div>
     </div>
-    <!--/ Concurrent Work. -->
 
   </div>
 </section>
@@ -268,14 +321,14 @@
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
-    <pre><code>@misc{zhang2025observationactionlatentactionbased,
-  title={From Observation to Action: Latent Action-based Primitive Segmentation for VLA Pre-training in Industrial Settings}, 
-  author={Jiajie Zhang and Sören Schwertfeger and Alexander Kleiner},
-  year={2025},
-  eprint={2511.21428},
+    <pre><code>@misc{zhang2026osmagnavhierarchicalsemantictopometric,
+  title={osmAG-Nav: A Hierarchical Semantic Topometric Navigation Stack for Robust Lifelong Indoor Autonomy},
+  author={Yongqi Zhang and Jiajie Zhang and Chengqian Li and Fujing Xie and Sören Schwertfeger},
+  year={2026},
+  eprint={2603.28271},
   archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2511.21428}, 
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2603.28271},
 }</code></pre>
   </div>
 </section>
@@ -285,10 +338,15 @@
   <div class="container">
     <div class="content has-text-centered">
       <a class="icon-link"
-         href="./static/videos/nerfies_paper.pdf">
+         href="./static/papers/osmag-nav-arxiv-2603.28271.pdf">
         <i class="fas fa-file-pdf"></i>
       </a>
-      <a class="icon-link" href="https://jiajiezhang7.github.io/" class="external-link" disabled>
+      <a class="icon-link"
+         href="https://arxiv.org/abs/2603.28271">
+        <i class="ai ai-arxiv"></i>
+      </a>
+      <a class="icon-link"
+         href="https://github.com/jiajiezhang7/osmAG-Nav">
         <i class="fab fa-github"></i>
       </a>
     </div>
@@ -296,16 +354,10 @@
       <div class="column is-8">
         <div class="content">
           <p>
-            This website is licensed under a <a rel="license"
-                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
+            This page summarizes <i>osmAG-Nav: A Hierarchical Semantic Topometric Navigation Stack for Robust Lifelong Indoor Autonomy</i> and mirrors the key figures, quantitative results, and citation from the authors' arXiv release.
           </p>
           <p>
-            This means you are free to borrow the <a
-              href="https://github.com/nerfies/nerfies.github.io">source code</a> of this website,
-            we just ask that you link back to this page in the footer.
-            Please remember to remove the analytics code included in the header of the website which
-            you do not want on your website.
+            The Paper, arXiv, and Code links above point to the local PDF copy, the public arXiv record, and the repository associated with this project page.
           </p>
         </div>
       </div>
